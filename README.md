@@ -8,8 +8,6 @@ That number needs context though, and the context is the interesting part. About
 
 ![tests](https://github.com/N4D3RI/megaline-plan-classifier/actions/workflows/tests.yml/badge.svg)
 
-Completed as the Sprint 8 project in the TripleTen Data Science and ML program, and approved on the first submission with no required revisions.
-
 ## The data
 
 3,214 rows, one per subscriber month, from `users_behavior.csv`.
@@ -139,3 +137,8 @@ Python 3, pandas, NumPy, scikit-learn, Matplotlib, Jupyter. CI runs the suite on
 ## Reproducibility
 
 Every model uses `random_state=12345`, both splits are stratified, and `load_data` raises immediately if the schema or completeness assumptions break, rather than letting bad numbers flow downstream unnoticed.
+
+---
+
+Originally built during the TripleTen Data Science and ML program.
+Code is [MIT](LICENSE).
